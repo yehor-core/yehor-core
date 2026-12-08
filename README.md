@@ -2,9 +2,9 @@
 Senior Backend Engineer(full-stack background) | 5+ years of building in Python | I fix the backend problems that quietly break trust.
 
 ### Projects
-- [Vault](https://github.com/yehor-core/vault) — a browser-native private-key store on top of IndexedDB: ed25519, secp256k1 and passkey keys in named scopes, encrypted at rest, in a vault that is unprotected or passkey-protected.
-- [Data Room](https://github.com/yehor-core/data-room) — a virtual data room with nested folders, file uploads and Google sign-in, deployed on Vercel.
+- [CompetitorPulse](https://github.com/yehor-core/competitor-pulse) — tracks competitors' product listings and explains changes with an LLM.
+- [Vault](https://github.com/yehor-core/vault) — encrypted private-key store in the browser, with passkey protection.
 
-**Stack:** Python, PostgreSQL, FastAPI, React, TypeScript
+**Stack:** Python, TypeScript, PostgreSQL, FastAPI, React
 
 [LinkedIn](https://linkedin.com/in/kanunnikov-yehor) · [kanunnikovyehor@gmail.com](mailto:kanunnikovyehor@gmail.com)
